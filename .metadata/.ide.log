@@ -1333,3 +1333,1493 @@ java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()"
 2026-05-08 17:24:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:24:10 PM java.util.prefs.FileSystemPreferences syncWorld
 2026-05-08 17:24:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
 2026-05-08 17:24:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:24:40,648 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:24:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:24:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:24:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:24:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:24:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:24:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:24:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:25:10,647 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:25:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:25:10,647 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:25:10,647 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:25:10,647 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:25:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:25:10,647 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:25:10,647 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:25:40,648 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:25:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:25:40,648 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:25:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:25:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:25:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:25:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:25:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:26:10,648 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:26:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:26:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:26:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:26:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:26:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:26:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:26:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:26:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:26:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:26:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:26:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:26:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:26:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:26:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:26:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:27:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:27:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:27:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:27:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:27:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:27:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:27:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:27:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:27:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:27:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:27:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:27:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:27:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:27:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:27:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:27:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:28:10,648 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:28:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:28:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:28:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:28:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:28:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:28:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:28:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:28:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:28:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:28:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:28:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:28:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:28:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:28:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:28:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:29:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:29:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:29:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:29:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:29:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:29:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:29:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:29:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:29:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:29:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:29:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:29:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:29:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:29:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:29:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:29:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:30:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:30:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:30:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:30:10,688 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:30:10,688 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:30:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:30:10,689 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:30:10,689 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:30:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:30:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:30:40,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:30:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:30:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:30:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:30:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:30:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:31:10,649 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:31:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:31:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:31:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:31:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:31:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:31:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:31:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:31:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:31:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:31:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:31:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:31:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:31:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:31:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:31:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:32:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:32:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:32:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:32:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:32:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:32:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:32:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:32:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:32:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:32:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:32:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:32:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:32:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:32:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:32:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:32:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:33:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:33:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:33:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:33:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:33:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:33:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:33:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:33:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:33:40,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:33:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:33:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:33:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:33:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:33:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:33:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:33:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:34:10,650 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:34:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:34:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:34:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:34:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:34:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:34:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:34:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:34:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:34:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:34:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:34:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:34:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:34:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:34:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:34:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:35:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:35:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:35:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:35:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:35:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:35:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:35:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:35:10,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:35:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:35:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:35:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:35:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:35:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:35:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:35:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:35:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:36:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:36:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:36:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:36:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:36:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:36:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:36:10,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:36:10,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:36:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:36:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:36:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:36:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:36:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:36:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:36:40,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:36:40,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:37:10,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:37:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:37:10,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:37:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:37:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:37:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:37:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:37:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:37:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:37:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:37:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:37:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:37:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:37:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:37:40,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:37:40,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:38:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:38:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:38:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:38:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:38:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:38:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:38:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:38:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:38:40,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:38:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:38:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:38:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:38:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:38:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:38:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:38:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:39:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:39:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:39:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:39:10,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:39:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:39:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:39:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:39:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:39:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:39:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:39:40,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:39:40,690 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:39:40,690 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:39:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:39:40,690 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:39:40,691 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:40:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:40:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:40:10,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:40:10,663 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:40:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:40:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:40:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:40:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:40:40,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:40:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:40:40,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:40:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:40:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:40:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:40:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:40:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:41:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:41:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:41:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:41:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:41:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:41:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:41:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:41:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:41:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:41:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:41:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:41:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:41:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:41:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:41:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:41:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:42:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:42:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:42:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:42:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:42:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:42:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:42:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:42:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:42:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:42:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:42:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:42:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:42:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:42:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:42:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:42:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:43:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:43:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:43:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:43:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:43:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:43:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:43:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:43:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:43:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:43:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:43:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:43:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:43:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:43:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:43:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:43:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:44:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:44:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:44:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:44:10,692 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:44:10,693 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:44:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:44:10,693 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:44:10,693 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:44:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:44:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:44:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:44:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:44:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:44:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:44:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:44:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:45:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:45:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:45:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:45:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:45:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:45:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:45:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:45:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:45:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:45:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:45:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:45:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:45:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:45:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:45:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:45:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:46:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:46:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:46:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:46:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:46:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:46:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:46:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:46:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:46:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:46:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:46:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:46:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:46:40,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:46:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:46:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:46:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:47:10,654 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:47:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:47:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:47:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:47:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:47:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:47:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:47:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:47:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:47:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:47:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:47:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:47:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:47:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:47:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:47:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:48:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:48:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:48:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:48:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:48:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:48:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:48:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:48:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:48:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:48:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:48:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:48:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:48:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:48:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:48:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:48:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:49:10,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:49:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:49:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:49:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:49:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:49:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:49:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:49:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:49:40,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:49:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:49:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:49:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:49:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:49:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:49:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:49:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:50:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:50:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:50:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:50:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:50:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:50:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:50:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:50:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:50:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:50:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:50:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:50:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:50:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:50:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:50:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:50:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:51:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:51:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:51:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:51:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:51:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:51:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:51:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:51:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:51:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:51:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:51:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:51:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:51:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:51:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:51:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:51:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:52:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:52:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:52:10,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:52:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:52:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:52:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:52:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:52:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:52:40,656 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:52:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:52:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:52:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:52:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:52:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:52:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:52:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:53:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:53:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:53:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:53:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:53:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:53:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:53:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:53:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:53:40,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:53:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:53:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:53:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:53:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:53:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:53:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:53:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:54:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:54:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:54:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:54:10,657 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:54:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:54:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:54:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:54:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:54:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:54:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:54:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:54:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:54:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:54:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:54:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:54:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:55:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:55:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:55:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:55:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:55:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:55:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:55:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:55:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:55:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:55:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:55:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:55:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:55:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:55:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:55:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:55:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:56:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:56:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:56:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:56:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:56:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:56:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:56:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:56:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:56:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:56:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:56:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:56:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:56:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:56:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:56:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:56:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:57:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:57:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:57:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:57:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:57:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:57:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:57:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:57:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:57:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:57:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:57:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:57:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:57:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:57:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:57:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:57:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:58:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:58:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:58:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:58:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:58:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:58:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:58:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:58:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:58:40,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:58:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:58:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:58:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:58:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:58:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:58:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:58:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:59:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:59:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:59:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:59:10,696 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:59:10,696 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:59:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:59:10,696 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:59:10,696 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:59:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:59:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 17:59:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 17:59:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 17:59:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 5:59:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 17:59:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 17:59:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:00:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:00:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:00:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:00:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:00:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:00:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:00:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:00:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:00:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:00:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:00:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:00:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:00:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:00:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:00:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:00:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:01:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:01:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:01:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:01:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:01:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:01:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:01:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:01:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:01:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:01:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:01:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:01:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:01:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:01:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:01:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:01:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:02:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:02:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:02:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:02:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:02:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:02:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:02:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:02:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:02:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:02:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:02:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:02:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:02:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:02:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:02:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:02:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:03:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:03:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:03:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:03:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:03:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:03:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:03:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:03:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:03:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:03:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:03:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:03:40,670 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:03:40,671 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:03:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:03:40,671 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:03:40,671 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:04:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:04:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:04:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:04:10,658 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:04:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:04:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:04:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:04:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:04:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:04:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:04:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:04:40,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:04:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:04:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:04:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:04:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:05:10,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:05:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:05:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:05:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:05:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:05:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:05:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:05:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:05:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:05:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:05:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:05:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:05:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:05:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:05:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:05:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:06:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:06:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:06:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:06:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:06:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:06:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:06:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:06:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:06:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:06:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:06:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:06:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:06:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:06:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:06:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:06:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:07:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:07:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:07:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:07:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:07:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:07:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:07:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:07:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:07:39,656 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 696957144 Bytes (793772032)
+2026-05-08 18:07:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:07:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:07:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:07:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:07:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:07:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:07:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:07:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:07:41,221 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 250311264 Bytes (793772032)
+2026-05-08 18:07:41,329 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 273966752 Bytes (793772032)
+2026-05-08 18:07:45,062 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FREERTOS
+2026-05-08 18:07:45,062 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-05-08 18:07:45,062 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-05-08 18:07:45,062 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-05-08 18:07:45,063 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-05-08 18:07:45,063 [INFO] CodeGenerator:892 - code generatio: config db path: /opt/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.common.mx_6.15.0.202507011659//db/
+2026-05-08 18:07:45,206 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/license.tmp_save
+2026-05-08 18:07:45,421 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/license.tmp
+2026-05-08 18:07:45,446 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/gpio.tmp_save
+2026-05-08 18:07:45,536 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/gpio.tmp
+2026-05-08 18:07:45,601 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2026-05-08 18:07:45,604 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp_save
+2026-05-08 18:07:45,666 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp
+2026-05-08 18:07:45,667 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp_save
+2026-05-08 18:07:45,732 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp
+2026-05-08 18:07:45,734 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp_save
+2026-05-08 18:07:45,789 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp
+2026-05-08 18:07:45,791 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp_save
+2026-05-08 18:07:45,842 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp
+2026-05-08 18:07:45,843 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp_save
+2026-05-08 18:07:45,891 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp
+2026-05-08 18:07:45,892 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp_save
+2026-05-08 18:07:45,939 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp
+2026-05-08 18:07:45,940 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp_save
+2026-05-08 18:07:45,981 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp
+2026-05-08 18:07:45,989 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2026-05-08 18:07:45,991 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp_save
+2026-05-08 18:07:46,030 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp
+2026-05-08 18:07:46,031 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp_save
+2026-05-08 18:07:46,070 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp
+2026-05-08 18:07:46,071 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp_save
+2026-05-08 18:07:46,109 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp
+2026-05-08 18:07:46,110 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp_save
+2026-05-08 18:07:46,151 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp
+2026-05-08 18:07:46,152 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp_save
+2026-05-08 18:07:46,190 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp
+2026-05-08 18:07:46,191 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp_save
+2026-05-08 18:07:46,230 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp
+2026-05-08 18:07:46,231 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp_save
+2026-05-08 18:07:46,268 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp
+2026-05-08 18:07:46,270 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/FreeRTOSConfig.h_save
+2026-05-08 18:07:46,324 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/FreeRTOSConfig.h
+2026-05-08 18:07:46,326 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/freertos.c_save
+2026-05-08 18:07:46,366 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/freertos.c
+2026-05-08 18:07:46,369 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_it.c_save
+2026-05-08 18:07:46,520 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_it.c
+2026-05-08 18:07:46,521 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_it.h_save
+2026-05-08 18:07:46,559 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_it.h
+2026-05-08 18:07:46,565 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_msp.c_save
+2026-05-08 18:07:46,625 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_msp.c
+2026-05-08 18:07:46,626 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/system.tmp_save
+2026-05-08 18:07:46,664 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/system.tmp
+2026-05-08 18:07:46,665 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_timebase_tim.c_save
+2026-05-08 18:07:46,709 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_timebase_tim.c
+2026-05-08 18:07:46,712 [INFO] CodeEngine:321 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_hal_conf.h_save
+2026-05-08 18:07:46,761 [INFO] CodeEngine:345 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_hal_conf.h
+2026-05-08 18:07:46,782 [WARN] IPConfigManager:3238 - Warning: the RefConfig PLL2P_FOR_MCO is not available in your config.xml file
+2026-05-08 18:07:46,791 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/main.h_save
+2026-05-08 18:07:46,885 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/main.h
+2026-05-08 18:07:46,886 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/main.c_save
+2026-05-08 18:07:46,967 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/main.c
+2026-05-08 18:07:47,191 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 44mS.
+2026-05-08 18:07:47,194 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2026-05-08 18:07:47,270 [INFO] ConfigFileManager:1595 - The Die is : DIE421
+2026-05-08 18:07:48,021 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 827mS.
+2026-05-08 18:07:48,021 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-05-08 18:07:48,022 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-05-08 18:08:10,698 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:08:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:08:10,698 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:08:10,698 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:08:10,698 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:08:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:08:10,698 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:08:10,698 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:08:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:08:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:08:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:08:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:08:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:08:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:08:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:08:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:09:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:09:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:09:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:09:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:09:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:09:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:09:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:09:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:09:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:09:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:09:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:09:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:09:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:09:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:09:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:09:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:10:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:10:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:10:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:10:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:10:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:10:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:10:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:10:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:10:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:10:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:10:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:10:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:10:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:10:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:10:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:10:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:11:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:11:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:11:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:11:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:11:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:11:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:11:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:11:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:11:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:11:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:11:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:11:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:11:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:11:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:11:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:11:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:12:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:12:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:12:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:12:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:12:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:12:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:12:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:12:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:12:40,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:12:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:12:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:12:40,672 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:12:40,672 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:12:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:12:40,672 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:12:40,672 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:13:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:13:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:13:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:13:10,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:13:10,663 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:13:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:13:10,663 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:13:10,663 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:13:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:13:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:13:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:13:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:13:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:13:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:13:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:13:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:14:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:14:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:14:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:14:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:14:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:14:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:14:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:14:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:14:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:14:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:14:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:14:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:14:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:14:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:14:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:14:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:14:44,363 [INFO] MainUpdater:2872 - connection check result : 10
+2026-05-08 18:14:44,364 [INFO] MainUpdater:2872 - connection check result : 10
+2026-05-08 18:14:44,385 [INFO] MicroXplorer:468 - Change Database Path : 
+2026-05-08 18:14:44,386 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.150
+2026-05-08 18:14:44,395 [ERROR] ProjectManagerView:395 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$9.caretUpdate(ProjectChoiceTab.java:2706) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:408) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4484) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4506) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:857) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1343) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1242) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1223) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1819) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:227) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:781) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:740) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:699) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1725) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:993) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3813) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1987) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:558) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:247) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:392) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:899) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:792) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:288) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:364) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:342) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:264) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.15.0.202507011659/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2026-05-08 18:14:44,396 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2026-05-08 18:14:44,396 [INFO] ThirdParty:873 - entering critical section [close project]
+2026-05-08 18:14:44,396 [INFO] ThirdParty:883 - exiting critical section [close project]
+2026-05-08 18:14:44,398 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-05-08 18:14:44,404 [WARN] IpParametersView:155 - Warning: This peripheral hasn't parameters
+2026-05-08 18:14:44,407 [WARN] MainPanel:289 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2026-05-08 18:14:44,410 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 311738128 Bytes (793772032)
+2026-05-08 18:14:44,411 [INFO] MicroXplorer:468 - Change Database Path : 
+2026-05-08 18:14:44,411 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.150
+2026-05-08 18:14:44,411 [INFO] OpenFileManager:355 - Change cursor
+2026-05-08 18:14:44,425 [INFO] RulesReader:64 - Compatibility file has been processed (317 Rules)
+2026-05-08 18:14:44,428 [INFO] Mcu:2029 - Initializing MCU STM32F446R(C-E)Tx STM32F446RETx STM32F446RET6
+2026-05-08 18:14:45,113 [INFO] Context:786 - Trying to add GPIOservice into a context  which must be forbidden
+2026-05-08 18:14:45,519 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) Pin6 (VP_RIF_VS_RIF1) cannot be retrieved for this MCU
+2026-05-08 18:14:45,562 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2026-05-08 18:14:45,562 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2026-05-08 18:14:45,562 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2026-05-08 18:14:45,562 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2026-05-08 18:14:45,562 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2026-05-08 18:14:45,573 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,573 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,573 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,573 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,573 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:14:45,574 [WARN] ModelPack:524 - Component already loaded: STMicroelectronics:HAL Drivers:0.0.0:STMicroelectronics:Device:STMicro_Driver:XSPI:HAL::0.0.1:HAL_XSPI
+2026-05-08 18:14:45,690 [INFO] ThirdPartyModel:298 - Start build external matchings
+2026-05-08 18:14:46,286 [INFO] ThirdPartyModel:316 - End build external matchings
+2026-05-08 18:14:46,300 [INFO] RtosManager:1018 - Current active RTOS is FREERTOS [Cortex-M4NS]
+2026-05-08 18:14:46,317 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Invalid parameter (FamilyName)
+2026-05-08 18:14:46,317 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Parameter (MCO2PinFreq_Value) has invalid value (180000000)
+2026-05-08 18:14:46,318 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Parameter (SDIOFreq_Value) has invalid value (180000000)
+2026-05-08 18:14:46,318 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Parameter (USBFreq_Value) has invalid value (180000000)
+2026-05-08 18:14:46,432 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 522186880 Bytes (823132160)
+2026-05-08 18:14:46,448 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2026-05-08 18:14:46,449 [INFO] ThirdParty:835 - entering critical section [change project]
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.5.0
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2026-05-08 18:14:46,449 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IotConnect X-CUBE-IoTC-DA16k-PMOD 1.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.2.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics eDS-WB_DPC_TT-BIDIR 2.1.1
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST67W61 1.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.19.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STAIOTCFT 1.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :quantropi X-CUBE-qispace-sdk-base 2.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 2.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics eDS-WB_DPC_VIENNA 1.2.0
+2026-05-08 18:14:46,450 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.4.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics eDS-WB_DPC_3PH2L-BIDIR 1.1.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.7.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.5.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.2.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.5.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.1.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.1.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 1.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.1
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.2.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST67W61 1.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STAIOTCFT 1.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2026-05-08 18:14:46,451 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 12.1.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.1.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.3.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.2.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IOTCONNECT X-CUBE-iotc-st67-sdk 1.0.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.3
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.1.0
+2026-05-08 18:14:46,452 [INFO] ThirdParty:841 - exiting critical section [change project]
+2026-05-08 18:14:46,678 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-05-08 18:14:46,678 [INFO] PinOutPanel:1589 - setPackage(STM32F446RETx,LQFP64)
+2026-05-08 18:14:46,989 [INFO] UtilMem:75 - Before build in PCC Used Memory: 308796960 Bytes (823132160)
+2026-05-08 18:14:47,178 [INFO] UtilMem:75 - After build in PCC Used Memory: 359128608 Bytes (823132160)
+2026-05-08 18:14:47,183 [INFO] ApiDbMcu:532 - Load IP Config File for FREERTOS
+2026-05-08 18:14:47,197 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,197 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,197 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,197 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,197 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,198 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,199 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,200 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,201 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,202 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,203 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,203 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,203 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,203 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,203 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,204 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,204 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:14:47,206 [INFO] ApiDbMcu:532 - Load IP Config File for PDM2PCM
+2026-05-08 18:14:47,211 [WARN] FreeRTOS:1023 - Null or empty value: should not occur! (nothing added to the table)
+2026-05-08 18:14:47,227 [INFO] CADModel:165 - CPN selected for project levelSTM32F446RET6
+2026-05-08 18:14:47,228 [INFO] CADModel:114 - Register for checkConnection events
+2026-05-08 18:14:47,229 [INFO] RtosManager:728 - Active RTOS found at IOC load: FREERTOS [Cortex-M4NS]
+2026-05-08 18:14:47,273 [INFO] OpenFileManager:386 - Restore cursor
+2026-05-08 18:15:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:15:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:15:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:15:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:15:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:15:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:15:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:15:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:15:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:15:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:15:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:15:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:15:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:15:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:15:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:15:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:16:10,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:16:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:16:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:16:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:16:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:16:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:16:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:16:10,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:16:40,661 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:16:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:16:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:16:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:16:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:16:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:16:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:16:40,662 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:17:10,663 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:17:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:17:10,663 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:17:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:17:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:17:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:17:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:17:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:17:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:17:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:17:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:17:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:17:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:17:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:17:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:17:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:18:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:18:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:18:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:18:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:18:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:18:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:18:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:18:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:18:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:18:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:18:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:18:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:18:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:18:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:18:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:18:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:19:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:19:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:19:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:19:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:19:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:19:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:19:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:19:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:19:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:19:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:19:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:19:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:19:40,675 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:19:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:19:40,675 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:19:40,676 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:20:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:20:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:20:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:20:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:20:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:20:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:20:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:20:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:20:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:20:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:20:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:20:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:20:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:20:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:20:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:20:40,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:21:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:21:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:21:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:21:10,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:21:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:21:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:21:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:21:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:21:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:21:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:21:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:21:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:21:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:21:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:21:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:21:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:22:07,235 [INFO] MainUpdater:2872 - connection check result : 10
+2026-05-08 18:22:07,235 [INFO] MainUpdater:2872 - connection check result : 10
+2026-05-08 18:22:07,256 [INFO] MicroXplorer:468 - Change Database Path : 
+2026-05-08 18:22:07,256 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.150
+2026-05-08 18:22:07,263 [ERROR] ProjectManagerView:395 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$9.caretUpdate(ProjectChoiceTab.java:2706) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:408) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4484) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4506) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:857) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1343) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1242) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1223) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1819) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:227) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:781) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:740) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:699) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1725) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:993) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3813) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1987) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:558) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:247) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:392) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:899) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:792) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:288) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:364) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:342) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:264) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.15.0.202507011659/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.15.0.202507011659/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2026-05-08 18:22:07,264 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2026-05-08 18:22:07,264 [INFO] ThirdParty:873 - entering critical section [close project]
+2026-05-08 18:22:07,265 [INFO] ThirdParty:883 - exiting critical section [close project]
+2026-05-08 18:22:07,266 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-05-08 18:22:07,271 [WARN] IpParametersView:155 - Warning: This peripheral hasn't parameters
+2026-05-08 18:22:07,274 [WARN] MainPanel:289 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2026-05-08 18:22:07,276 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 317857568 Bytes (823132160)
+2026-05-08 18:22:07,277 [INFO] MicroXplorer:468 - Change Database Path : 
+2026-05-08 18:22:07,277 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.150
+2026-05-08 18:22:07,277 [INFO] OpenFileManager:355 - Change cursor
+2026-05-08 18:22:07,281 [INFO] Mcu:2029 - Initializing MCU STM32F446R(C-E)Tx STM32F446RETx STM32F446RET6
+2026-05-08 18:22:07,827 [INFO] Context:786 - Trying to add GPIOservice into a context  which must be forbidden
+2026-05-08 18:22:08,289 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) Pin6 (VP_RIF_VS_RIF1) cannot be retrieved for this MCU
+2026-05-08 18:22:08,313 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2026-05-08 18:22:08,314 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2026-05-08 18:22:08,314 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2026-05-08 18:22:08,314 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2026-05-08 18:22:08,314 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,324 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2026-05-08 18:22:08,325 [WARN] ModelPack:524 - Component already loaded: STMicroelectronics:HAL Drivers:0.0.0:STMicroelectronics:Device:STMicro_Driver:XSPI:HAL::0.0.1:HAL_XSPI
+2026-05-08 18:22:08,429 [INFO] ThirdPartyModel:298 - Start build external matchings
+2026-05-08 18:22:08,988 [INFO] ThirdPartyModel:316 - End build external matchings
+2026-05-08 18:22:08,995 [INFO] RtosManager:1018 - Current active RTOS is FREERTOS [Cortex-M4NS]
+2026-05-08 18:22:08,998 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Invalid parameter (FamilyName)
+2026-05-08 18:22:08,998 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Parameter (MCO2PinFreq_Value) has invalid value (180000000)
+2026-05-08 18:22:08,998 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Parameter (SDIOFreq_Value) has invalid value (180000000)
+2026-05-08 18:22:08,998 [INFO] ImportTextPane:234 - (OptionalMessage_ERROR) IP (RCC) : Parameter (USBFreq_Value) has invalid value (180000000)
+2026-05-08 18:22:09,094 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 485057216 Bytes (838860800)
+2026-05-08 18:22:09,098 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2026-05-08 18:22:09,098 [INFO] ThirdParty:835 - entering critical section [change project]
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.5.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IotConnect X-CUBE-IoTC-DA16k-PMOD 1.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.2.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics eDS-WB_DPC_TT-BIDIR 2.1.1
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST67W61 1.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.19.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STAIOTCFT 1.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :quantropi X-CUBE-qispace-sdk-base 2.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 2.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2026-05-08 18:22:09,099 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics eDS-WB_DPC_VIENNA 1.2.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.4.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics eDS-WB_DPC_3PH2L-BIDIR 1.1.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.7.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.5.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.2.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.5.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.1.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.1.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.1
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.2.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST67W61 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STAIOTCFT 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2026-05-08 18:22:09,100 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 12.1.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.1.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.3.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.2.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IOTCONNECT X-CUBE-iotc-st67-sdk 1.0.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.3
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.1.0
+2026-05-08 18:22:09,101 [INFO] ThirdParty:841 - exiting critical section [change project]
+2026-05-08 18:22:09,260 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-05-08 18:22:09,260 [INFO] PinOutPanel:1589 - setPackage(STM32F446RETx,LQFP64)
+2026-05-08 18:22:09,390 [INFO] UtilMem:75 - Before build in PCC Used Memory: 692760816 Bytes (838860800)
+2026-05-08 18:22:09,487 [INFO] UtilMem:75 - After build in PCC Used Memory: 742043904 Bytes (838860800)
+2026-05-08 18:22:09,490 [INFO] ApiDbMcu:532 - Load IP Config File for FREERTOS
+2026-05-08 18:22:09,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,506 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,507 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,526 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,526 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,526 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,526 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,526 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,527 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,528 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,529 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,529 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,529 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,529 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,530 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,530 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,530 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,530 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,530 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-05-08 18:22:09,532 [INFO] ApiDbMcu:532 - Load IP Config File for PDM2PCM
+2026-05-08 18:22:09,536 [WARN] FreeRTOS:1023 - Null or empty value: should not occur! (nothing added to the table)
+2026-05-08 18:22:09,549 [INFO] CADModel:165 - CPN selected for project levelSTM32F446RET6
+2026-05-08 18:22:09,549 [INFO] CADModel:114 - Register for checkConnection events
+2026-05-08 18:22:09,551 [INFO] RtosManager:728 - Active RTOS found at IOC load: FREERTOS [Cortex-M4NS]
+2026-05-08 18:22:09,587 [INFO] OpenFileManager:386 - Restore cursor
+2026-05-08 18:22:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:22:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:22:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:22:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:22:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:22:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:22:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:22:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:22:38,115 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 509277456 Bytes (838860800)
+2026-05-08 18:22:39,318 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 533921040 Bytes (838860800)
+2026-05-08 18:22:39,402 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 575938152 Bytes (838860800)
+2026-05-08 18:22:40,677 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:22:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:22:40,678 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:22:40,678 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:22:40,680 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:22:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:22:40,680 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:22:40,681 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:22:42,214 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FREERTOS
+2026-05-08 18:22:42,215 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-05-08 18:22:42,215 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-05-08 18:22:42,215 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-05-08 18:22:42,215 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-05-08 18:22:42,215 [INFO] CodeGenerator:892 - code generatio: config db path: /opt/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.common.mx_6.15.0.202507011659//db/
+2026-05-08 18:22:42,275 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/license.tmp_save
+2026-05-08 18:22:42,458 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/license.tmp
+2026-05-08 18:22:42,506 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/gpio.tmp_save
+2026-05-08 18:22:42,603 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/gpio.tmp
+2026-05-08 18:22:42,645 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2026-05-08 18:22:42,651 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp_save
+2026-05-08 18:22:42,709 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp
+2026-05-08 18:22:42,710 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp_save
+2026-05-08 18:22:42,777 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp
+2026-05-08 18:22:42,779 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp_save
+2026-05-08 18:22:42,840 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp
+2026-05-08 18:22:42,841 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp_save
+2026-05-08 18:22:42,905 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp
+2026-05-08 18:22:42,906 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp_save
+2026-05-08 18:22:42,952 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp
+2026-05-08 18:22:42,954 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp_save
+2026-05-08 18:22:43,000 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp
+2026-05-08 18:22:43,001 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp_save
+2026-05-08 18:22:43,041 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp
+2026-05-08 18:22:43,051 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2026-05-08 18:22:43,054 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp_save
+2026-05-08 18:22:43,108 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_inc.tmp
+2026-05-08 18:22:43,109 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp_save
+2026-05-08 18:22:43,171 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_vars.tmp
+2026-05-08 18:22:43,173 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp_save
+2026-05-08 18:22:43,227 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_pfp.tmp
+2026-05-08 18:22:43,228 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp_save
+2026-05-08 18:22:43,269 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_obj_creat.tmp
+2026-05-08 18:22:43,270 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp_save
+2026-05-08 18:22:43,308 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_kernelStart.tmp
+2026-05-08 18:22:43,309 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp_save
+2026-05-08 18:22:43,347 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_default_thread.tmp
+2026-05-08 18:22:43,349 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp_save
+2026-05-08 18:22:43,387 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/rtos_threads.tmp
+2026-05-08 18:22:43,388 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/FreeRTOSConfig.h_save
+2026-05-08 18:22:43,442 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/FreeRTOSConfig.h
+2026-05-08 18:22:43,443 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/freertos.c_save
+2026-05-08 18:22:43,486 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/freertos.c
+2026-05-08 18:22:43,489 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_it.c_save
+2026-05-08 18:22:43,613 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_it.c
+2026-05-08 18:22:43,614 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_it.h_save
+2026-05-08 18:22:43,651 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_it.h
+2026-05-08 18:22:43,655 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_msp.c_save
+2026-05-08 18:22:43,712 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_msp.c
+2026-05-08 18:22:43,713 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/system.tmp_save
+2026-05-08 18:22:43,748 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/MXTmpFiles/system.tmp
+2026-05-08 18:22:43,749 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_timebase_tim.c_save
+2026-05-08 18:22:43,787 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/stm32f4xx_hal_timebase_tim.c
+2026-05-08 18:22:43,790 [INFO] CodeEngine:321 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_hal_conf.h_save
+2026-05-08 18:22:43,829 [INFO] CodeEngine:345 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/stm32f4xx_hal_conf.h
+2026-05-08 18:22:43,842 [WARN] IPConfigManager:3238 - Warning: the RefConfig PLL2P_FOR_MCO is not available in your config.xml file
+2026-05-08 18:22:43,846 [INFO] ApiDbMcu:532 - Load IP Config File for RCC
+2026-05-08 18:22:43,849 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/main.h_save
+2026-05-08 18:22:43,905 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Inc/main.h
+2026-05-08 18:22:43,906 [INFO] CodeEngine:265 - oldGeneratedFile, /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/main.c_save
+2026-05-08 18:22:43,971 [INFO] CodeEngine:289 - Generated code: /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/sotri-tp0_01-stm32_proyect/Core/Src/main.c
+2026-05-08 18:22:44,140 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 21mS.
+2026-05-08 18:22:44,142 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2026-05-08 18:22:44,203 [INFO] ConfigFileManager:1595 - The Die is : DIE421
+2026-05-08 18:22:44,205 [INFO] ApiDbMcu:532 - Load IP Config File for FATFS
+2026-05-08 18:22:44,206 [INFO] ApiDbMcu:532 - Load IP Config File for LIBJPEG
+2026-05-08 18:22:44,211 [INFO] ApiDbMcu:532 - Load IP Config File for MBEDTLS
+2026-05-08 18:22:44,218 [INFO] ApiDbMcu:532 - Load IP Config File for USB_DEVICE
+2026-05-08 18:22:44,221 [INFO] ApiDbMcu:532 - Load IP Config File for USB_HOST
+2026-05-08 18:22:44,999 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 857mS.
+2026-05-08 18:22:45,000 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-05-08 18:22:45,001 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-05-08 18:23:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:23:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:23:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:23:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:23:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:23:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:23:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:23:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:23:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:23:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:23:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:23:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:23:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:23:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:23:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:23:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:24:10,667 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:24:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:24:10,668 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:24:10,668 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:24:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:24:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:24:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:24:10,670 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:24:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:24:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:24:40,667 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:24:40,667 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:24:40,668 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:24:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:24:40,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:24:40,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:25:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:25:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:25:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:25:10,677 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:25:10,678 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:25:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:25:10,679 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:25:10,679 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:25:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:25:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:25:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:25:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:25:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:25:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:25:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:25:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:26:10,668 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:26:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:26:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:26:10,669 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:26:10,670 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:26:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:26:10,670 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:26:10,671 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:26:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:26:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:26:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:26:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:26:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:26:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:26:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:26:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:27:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:27:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:27:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:27:10,703 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:27:10,704 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:27:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:27:10,704 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:27:10,704 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:27:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:27:40 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:27:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:27:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:27:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:27:40 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:27:40,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:27:40,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:28:10,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:28:10 PM java.util.prefs.FileSystemPreferences checkLockFile0ErrorCode
+2026-05-08 18:28:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not lock System prefs. Unix error code 2.
+2026-05-08 18:28:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:28:10,666 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] May 08, 2026 6:28:10 PM java.util.prefs.FileSystemPreferences syncWorld
+2026-05-08 18:28:10,667 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Couldn't flush system prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.
+2026-05-08 18:28:10,667 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-08 18:28:29,209 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
