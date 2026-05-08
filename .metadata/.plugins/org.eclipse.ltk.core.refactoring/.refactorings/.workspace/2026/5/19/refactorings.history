@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;sotri-tp0_01-stm32_proyect&apos;" deleteContents="false" description="Delete resource &apos;sotri-tp0_01-stm32_proyect&apos;" element1="/sotri-tp0_01-stm32_proyect" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1778270712044"/>
+</session>

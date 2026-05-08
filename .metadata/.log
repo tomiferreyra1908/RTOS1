@@ -1,0 +1,51 @@
+!SESSION 2026-05-06 21:08:42.374 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -data /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-05-06 21:08:46.941
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-05-06 21:08:46.942
+!MESSAGE Log4j2 initialized with config file /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-05-06 21:08:50.034
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-05-06 21:09:41.883 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -data /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-05-06 21:09:44.790
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-05-06 21:09:44.790
+!MESSAGE Log4j2 initialized with config file /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-05-06 21:09:47.089
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-05-08 17:01:35.001 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-05-08 17:01:38.474
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-05-08 17:01:38.475
+!MESSAGE Log4j2 initialized with config file /home/tomas1908/STM32CubeIDE/workspace_1.19.0/RTOS1/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-05-08 17:01:41.996
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-05-08 17:05:01.980
+!MESSAGE Indexed 'sotri-tp0_01-stm32_proyect' (19 sources, 81 headers) in 2.2 sec: 4,563 declarations; 21,879 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0076%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-05-08 17:08:40.204
+!MESSAGE Indexed 'sotri-tp0_01-stm32_proyect' (23 sources, 143 headers) in 2.29 sec: 12,666 declarations; 45,982 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (0.41%)
